@@ -1,7 +1,7 @@
 ---
 title: "Steer, Don't Retrain: Test-Time Aesthetic Refinement of Frozen Vision-Language Layout Generators"
-date: 2026-11-08
-published: "Nov 2026"
+date: 2027-01-01
+published: "2027"
 description: "TesTAR: better layouts from a frozen vision-language layout generator by learning only a small noise pattern on its input canvas, guided by JADE, a layout judge trained on design."
 authors: ["Chirag Sehgal", "Nikitha SR", "Aradhya Neeraj Mathur", "Mayur Hemani", "Mausoom Sarkar"]
 venue: "AAAI 2027"
